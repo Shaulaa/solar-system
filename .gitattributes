@@ -1,0 +1,15 @@
+# Normalize line endings for text files across platforms
+* text=auto eol=lf
+
+# Mark common binary assets so Git does not try to diff or merge them as text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+# Keep the lockfile out of language stats and review noise
+package-lock.json linguist-generated=true
