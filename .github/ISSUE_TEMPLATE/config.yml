@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Coba situsnya dulu
+    url: https://solarsystem.my.id
+    about: Lihat Tata Surya Interaktif langsung di browser sebelum membuka issue.
+  - name: Panduan kontribusi
+    url: https://github.com/Shaulaa/solar-system/blob/main/CONTRIBUTING.md
+    about: Baca cara berkontribusi dan melaporkan masalah dengan rapi.
